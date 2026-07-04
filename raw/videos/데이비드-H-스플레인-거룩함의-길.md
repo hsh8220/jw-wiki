@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/ea1e6e/1/o/jwb-086_KO_05_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/dc77e81/1/o/jwb-086_KO_05.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 데이비드 H. 스플레인: “거룩함의 길”

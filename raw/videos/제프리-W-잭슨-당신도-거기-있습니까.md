@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/ae297b/1/o/jwb-086_KO_06_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/a2c4d8/1/o/jwb-086_KO_06.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 제프리 W. 잭슨: 당신도 거기 있습니까?

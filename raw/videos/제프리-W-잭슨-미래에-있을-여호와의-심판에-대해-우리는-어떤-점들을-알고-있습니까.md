@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/e7e7d0/1/o/jwb-108_KO_19_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/6a57764/1/o/jwb-108_KO_19.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 제프리 W. 잭슨: 미래에 있을 여호와의 심판에 대해 우리는 어떤 점들을 알고 있습니까?

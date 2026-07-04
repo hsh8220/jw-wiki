@@ -11,7 +11,7 @@ video_url: https://akdd1.jw-cdn.org/sg2/p/6786b3/3/o/jwb-100_KO_02_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/e508b8/2/o/jwb-100_KO_02.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 제프리 W. 잭슨: 깨어 있고 지금 결단력 있게 행동하십시오

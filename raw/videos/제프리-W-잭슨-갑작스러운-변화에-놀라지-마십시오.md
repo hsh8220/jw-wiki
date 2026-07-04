@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/9199ae/2/o/jwb-120_KO_10_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/5fa631/1/o/jwb-120_KO_10.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 제프리 W. 잭슨: 갑작스러운 변화에 놀라지 마십시오

@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/8048c9/1/o/jwb_KO_202101_04_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/f4c7c6/1/o/jwb_KO_202101_04.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 데이비드 H. 스플레인: “참 좋지 않을까요?”

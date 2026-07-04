@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/4e5d1a4/1/o/jwb-100_KO_14_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/9e9c95/1/o/jwb-100_KO_14.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # M. 스티븐 레트: 모두가 하느님의 아들에게 입 맞추어야 하는 이유는 무엇입니까?

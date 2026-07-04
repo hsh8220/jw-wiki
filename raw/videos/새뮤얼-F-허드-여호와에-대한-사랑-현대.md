@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/dca452/2/o/jwb-108_KO_06_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/8fd28e/1/o/jwb-108_KO_06.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 새뮤얼 F. 허드: 여호와에 대한 사랑—현대

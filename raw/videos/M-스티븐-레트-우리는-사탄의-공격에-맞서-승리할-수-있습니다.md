@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/cfb3e4/2/o/jwb-097_KO_06_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/9a5197/1/o/jwb-097_KO_06.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # M. 스티븐 레트: 우리는 사탄의 공격에 맞서 승리할 수 있습니다!

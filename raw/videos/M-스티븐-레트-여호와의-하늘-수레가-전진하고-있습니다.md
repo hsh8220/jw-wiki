@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/a1f30e/2/o/jwb-108_KO_20_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/d42047f/2/o/jwb-108_KO_20.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # M. 스티븐 레트: 여호와의 하늘 수레가 전진하고 있습니다

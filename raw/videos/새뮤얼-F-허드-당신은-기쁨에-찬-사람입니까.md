@@ -11,7 +11,7 @@ video_url: https://akamd1.jw-cdn.org/sg2/p/230912/1/o/jwb-100_KO_10_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/cccd7e3/1/o/jwb-100_KO_10.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 새뮤얼 F. 허드: 당신은 기쁨에 찬 사람입니까?

@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/32bae71/2/o/jwb-120_KO_13_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/f30a4f2/2/o/jwb-120_KO_13.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # M. 스티븐 레트: 우리의 확실한 희망—결코 지루하지 않을 영원한 삶!

@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/8a9ba8/1/o/jwb-108_KO_13_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/397366/1/o/jwb-108_KO_13.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 데이비드 H. 스플레인: 자비로우신 “온 땅의 심판관”을 신뢰하십시오

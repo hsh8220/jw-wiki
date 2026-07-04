@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/a57adb/1/o/jwb-097_KO_08_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/0ed376/1/o/jwb-097_KO_08.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 새뮤얼 F. 허드: ‘내가 결코 너를 버리지 않겠다’

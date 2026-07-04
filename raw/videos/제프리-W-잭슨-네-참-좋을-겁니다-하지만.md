@@ -11,7 +11,7 @@ video_url: https://cfp2.jw-cdn.org/a/c21cdf/3/o/jwb_KO_202101_05_r720P.mp4
 subtitle_url: https://cfp2.jw-cdn.org/a/22f796/2/o/jwb_KO_202101_05.vtt
 transcript_lang: KO
 fetched: 2026-07-04 22:58
-ingested: false
+ingested: true
 ---
 
 # 제프리 W. 잭슨: 네, 참 좋을 겁니다. 하지만 …
