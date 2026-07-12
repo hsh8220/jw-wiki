@@ -28,7 +28,7 @@ _이 영상은 한국어·영어 자막이 모두 발행되지 않아 전사본�
 
 ## 관련 페이지
 
-[[entities/제프리 W. 잭슨]] · [[concepts/기쁨과 행복]] · [[overview]]
+[[entities/제프리 W. 잭슨]] · [[overview]]
 
 ## 출처
 - 동영상: <https://www.jw.org/ko/라이브러리/동영상/#ko/mediaitems/StudioTalks/pub-jwban_201603_1_VIDEO>

@@ -28,7 +28,7 @@ _이 영상은 한국어·영어 자막이 모두 발행되지 않아 전사본�
 
 ## 관련 페이지
 
-[[entities/데이비드 H. 스플레인]] · [[concepts/여호와의 이름과 목적]] · [[concepts/중립과 세상과 구별됨]] · [[overview]]
+[[entities/데이비드 H. 스플레인]] · [[overview]]
 
 ## 출처
 - 동영상: <https://www.jw.org/ko/라이브러리/동영상/#ko/mediaitems/StudioTalks/pub-jwban_201509_1_VIDEO>

@@ -23,7 +23,9 @@ tags: [연설, 제프리 W. 잭슨]
 - **길이**: 13:50 · 공개: 2017-06-14
 - **전사본**: E 자막(한국어 미발행, 폴백)
 
-@@TODO@@
+## 도입부 (전사본 발췌) — ⚠️ 영어 자막 기반
+
+The theme for our program this month is “Treasure Jehovah’s Reminders.” And it’s based on Psalm 19:7, where we’re told: “The reminder of Jehovah is trustworthy, making the inexperienced one wise.” In the original language, the word here translated as “reminder” comes from a root word meaning “to go over again, to repeat.” Reminders have always been an essential part of Jehovah’s teaching. In ancient Israel, God’s people continually received commandments, regulations, and reminders. In fact, Jehovah tells us that he sent his prophets “again and again” to repeatedly remind his people of their responsibilities.
 
 ## 인용 성구
 
@@ -41,7 +43,7 @@ tags: [연설, 제프리 W. 잭슨]
 
 ## 관련 페이지
 
-[[entities/제프리 W. 잭슨]] · [[concepts/사랑]] · [[concepts/지혜와 분별력]] · [[overview]]
+[[entities/제프리 W. 잭슨]] · [[overview]]
 
 ## 출처
 - 동영상: <https://www.jw.org/ko/라이브러리/동영상/#ko/mediaitems/StudioTalks/pub-jwb_201705_2_VIDEO>
