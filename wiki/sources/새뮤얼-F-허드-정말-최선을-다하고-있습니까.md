@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["갈라디아서 6:4", "고린도전서 10:12", "시편 103:14", "마가복음 12:30", "야고보서 4:8", "히브리서 10:24,25"]
 tags: [연설, 새뮤얼 F. 허드]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["격려와 세워 주는 말"]
+topic_status: curated
 ---
 
 # 새뮤얼 F. 허드: 정말 최선을 다하고 있습니까?

@@ -13,6 +13,10 @@ first_published: 2015-09-21T13:46:07.089Z
 transcript_lang: none
 date: 2026-06-06
 tags: [연설, 데이비드 H. 스플레인]
+summary_status: unavailable
+summary_updated: ""
+topics: ["믿음과 희망"]
+topic_status: auto
 ---
 
 # 데이비드 H. 스플레인: 이 세상 제도의 끝이 가까운 때
@@ -28,7 +32,7 @@ _이 영상은 한국어·영어 자막이 모두 발행되지 않아 전사본�
 
 ## 관련 페이지
 
-[[entities/데이비드 H. 스플레인]] · [[overview]]
+[[entities/데이비드 H. 스플레인]] · [[overview]] · [[concepts/믿음과 희망]]
 
 ## 출처
 - 동영상: <https://www.jw.org/ko/라이브러리/동영상/#ko/mediaitems/StudioTalks/pub-jwban_201509_1_VIDEO>

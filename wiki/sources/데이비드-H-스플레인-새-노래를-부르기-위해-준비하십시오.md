@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["시편 98:1"]
 tags: [연설, 데이비드 H. 스플레인]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["영적 장성과 훈련"]
+topic_status: curated
 ---
 
 # 데이비드 H. 스플레인: 새 노래를 부르기 위해 준비하십시오

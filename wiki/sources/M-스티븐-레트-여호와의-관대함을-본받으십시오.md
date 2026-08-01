@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["창세기 8:21", "시편 139:14", "잠언 3:27", "고린도전서 16:2", "잠언 15:23", "잠언 18:21", "골로새서 3:13"]
 tags: [연설, M. 스티븐 레트]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["관대함과 감사", "예수의 본과 제자도"]
+topic_status: curated
 ---
 
 # M. 스티븐 레트: 여호와의 관대함을 본받으십시오

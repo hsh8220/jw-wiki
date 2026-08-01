@@ -10,8 +10,9 @@
   - wiki/scriptures/<책>.md   (성경 책별 인용 구절 → 인용한 연설)
   - index.md 전체 재생성 (wiki/ 디렉터리를 스캔)
 
-요약(한 줄)은 제목의 '주제'를 사용한다(추출형). 개별 연설의 심층 요약은
-필요할 때 해당 전사본을 읽어 따로 작성한다.
+새 source는 제목과 도입부를 사용한 초안으로 만든다. 이미 `한 줄 요약`과 `핵심 내용`을
+갖춘 큐레이션 페이지는 다시 실행해도 덮어쓰지 않는다. 실제 지식화 완료는 LLM이 전사본
+전체를 읽고 두 섹션을 작성한 뒤에만 인정한다.
 
 사용법:
     python tools/gen_talk_pages.py            # 전체 생성
@@ -32,9 +33,8 @@ import jwscripture as js  # noqa: E402
 RAW_VID = ROOT / "raw" / "videos"
 WIKI = ROOT / "wiki"
 
-# 생성기가 건드리지 않는, 손으로 큐레이션한 페이지 (clobber 방지)
-SKIP_RAW = {"StudioMonthlyPrograms"}     # 졸업식 영상 등은 별도 큐레이션
-
+# 월간 프로그램 source는 별도 큐레이션하지만 성구 집계에는 반드시 포함한다.
+SKIP_SOURCE_CATEGORIES = {"StudioMonthlyPrograms"}
 
 def parse_frontmatter(text: str):
     """간단한 frontmatter 파서. (dict, body) 반환. title 내부 따옴표는 그대로 둠."""
@@ -99,6 +99,31 @@ def lead_excerpt(transcript: str, lang: str, n: int = 3):
     return " ".join(lines)
 
 
+def is_curated_source(path: Path) -> bool:
+    """사람/LLM이 전사본 전체를 읽어 완성한 source인지 판별한다."""
+    if not path.exists():
+        return False
+    text = path.read_text(encoding="utf-8")
+    return bool(
+        re.search(r"^## 한 줄 요약\s*$", text, re.M)
+        and re.search(r"^## 핵심 내용\s*$", text, re.M)
+    )
+
+
+def index_summary(fm: dict, body: str, limit: int = 180) -> str:
+    """index 설명은 큐레이션 한 줄 요약을 우선하고 생성 초안만 theme으로 폴백한다."""
+    match = re.search(
+        r"^## 한 줄 요약\s*$\n+(.*?)(?=^##\s|\Z)", body, re.M | re.S
+    )
+    if match:
+        summary = " ".join(line.strip() for line in match.group(1).splitlines() if line.strip())
+        summary = re.sub(r"\s+", " ", summary).strip()
+        if summary:
+            return summary if len(summary) <= limit else summary[: limit - 1].rstrip() + "…"
+    theme = str(fm.get("theme", "")).strip()
+    return theme if len(theme) <= limit else theme[: limit - 1].rstrip() + "…"
+
+
 def book_anchor(ref: str) -> str:
     book = js.book_of(ref)
     return f"[[scriptures/{book}|{ref}]]"
@@ -110,8 +135,6 @@ def collect():
     for f in sorted(RAW_VID.glob("*.md")):
         text = f.read_text(encoding="utf-8")
         fm, body = parse_frontmatter(text)
-        if fm.get("category") in SKIP_RAW:
-            continue
         title = fm.get("title", f.stem)
         speaker, theme = split_speaker(title)
         # 제목 괄호 안의 핵심 성구 추출 후, 표시용 주제에서는 그 괄호를 제거
@@ -133,7 +156,16 @@ def collect():
     return talks
 
 
+def source_generation_talks(talks):
+    """성구 집계에는 모두 쓰되 별도 큐레이션 category는 source/연사 자동 생성에서 제외."""
+    return [t for t in talks if t["fm"].get("category") not in SKIP_SOURCE_CATEGORIES]
+
+
 def write_source_page(t):
+    destination = WIKI / "sources" / f"{t['slug']}.md"
+    if is_curated_source(destination):
+        return False
+
     fm = t["fm"]
     tl_label = {"KO": "한국어 자막", "none": "전사본 없음(자막 미발행)"}.get(
         t["tlang"], f"{t['tlang']} 자막(한국어 미발행, 폴백)")
@@ -201,7 +233,8 @@ def write_source_page(t):
               f"- 전사본 원본: [[raw/videos/{t['slug']}]]"]
     if t["tlang"] not in ("KO", "none"):
         lines.append("- ⚠️ 한국어 자막 미발행 → 영어 자막을 전사·요약 근거로 사용.")
-    (WIKI / "sources" / f"{t['slug']}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    destination.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return True
 
 
 def write_speaker_pages(talks):
@@ -260,8 +293,9 @@ def rebuild_index():
 
     def one_line(f):
         fm, body = parse_frontmatter(f.read_text(encoding="utf-8"))
-        if fm.get("theme"):
-            return fm["theme"]
+        summary = index_summary(fm, body)
+        if summary:
+            return summary
         for line in body.splitlines():
             s = line.strip()
             if s and not s.startswith("#") and not s.startswith("-") and not s.startswith(">"):
@@ -299,25 +333,34 @@ def mark_ingested(talks):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--index-only", action="store_true", help="source를 건드리지 않고 index.md만 재생성")
     args = ap.parse_args()
 
+    if args.index_only:
+        rebuild_index()
+        print("index.md 재생성 완료")
+        return
+
     talks = collect()
+    source_talks = source_generation_talks(talks)
     with_tr = [t for t in talks if t["transcript"]]
-    speakers = {t["speaker"] for t in talks if t["speaker"]}
+    speakers = {t["speaker"] for t in source_talks if t["speaker"]}
     all_refs = {r for t in talks for r in t["scriptures"]}
     books = {js.book_of(r) for r in all_refs}
-    print(f"연설 {len(talks)}편 · 전사본 {len(with_tr)} · 연사 {len(speakers)}명 · "
+    print(f"동영상 {len(talks)}편(자동 source 대상 {len(source_talks)}) · "
+          f"전사본 {len(with_tr)} · 연사 {len(speakers)}명 · "
           f"성구 {len(all_refs)}곳 · 성경책 {len(books)}권")
     if args.dry_run:
         return
 
-    for t in talks:
-        write_source_page(t)
-    sp = write_speaker_pages(talks)
+    created = sum(bool(write_source_page(t)) for t in source_talks)
+    sp = write_speaker_pages(source_talks)
     bk = write_scripture_book_pages(talks)
     rebuild_index()
     mark_ingested(talks)
-    print(f"생성: 소스 {len(talks)} · 연사 {len(sp)} · 성경책 {len(bk)} · index.md 재생성 완료")
+    preserved = len(source_talks) - created
+    print(f"생성/갱신: 소스 {created} · 큐레이션 보존 {preserved} · "
+          f"연사 {len(sp)} · 성경책 {len(bk)} · index.md 재생성 완료")
 
 
 if __name__ == "__main__":

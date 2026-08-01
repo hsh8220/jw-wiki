@@ -14,6 +14,10 @@ transcript_lang: E
 date: 2026-06-06
 scriptures: ["시편 19:7", "베드로후서 1:12,13", "시편 103:2", "누가복음 10:39,40", "마태복음 24:45", "민수기 10:10", "시편 119:99", "출애굽기 17:14", "마태복음 7:24-27", "누가복음 6:46-48", "시편 119:111"]
 tags: [연설, 제프리 W. 잭슨]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["지혜와 분별력", "격려와 세워 주는 말", "성경과 영적 양식"]
+topic_status: auto
 ---
 
 # 재프리 W. 잭슨: 여호와의 생각나게 하는 것을 소중히 여기십시오
@@ -23,9 +27,20 @@ tags: [연설, 제프리 W. 잭슨]
 - **길이**: 13:50 · 공개: 2017-06-14
 - **전사본**: E 자막(한국어 미발행, 폴백)
 
-## 도입부 (전사본 발췌) — ⚠️ 영어 자막 기반
+## 한 줄 요약
 
-The theme for our program this month is “Treasure Jehovah’s Reminders.” And it’s based on Psalm 19:7, where we’re told: “The reminder of Jehovah is trustworthy, making the inexperienced one wise.” In the original language, the word here translated as “reminder” comes from a root word meaning “to go over again, to repeat.” Reminders have always been an essential part of Jehovah’s teaching. In ancient Israel, God’s people continually received commandments, regulations, and reminders. In fact, Jehovah tells us that he sent his prophets “again and again” to repeatedly remind his people of their responsibilities.
+(영어 자막 기반) 여호와의 생각나게 하는 것들은 반복을 통해 우리를 지혜롭게 하므로, 개인 연구와 메모·스터디 바이블 활용으로 그 교훈을 영구한 소유처럼 간직하라고 격려한다.
+
+## 핵심 내용
+
+- 시편 19:7은 여호와의 “생각나게 하는 것”이 신뢰할 만하며 경험 없는 사람을 지혜롭게 한다고 말한다.
+- “생각나게 하는 것”에 해당하는 표현은 반복해 되짚는다는 개념과 관련이 있으며, 여호와의 가르침에는 항상 반복이 포함되어 있었다.
+- 고대 이스라엘은 명령과 규정과 예언자들을 통해 반복적으로 책임을 상기받았다.
+- 베드로도 이미 진리에 굳게 서 있는 형제들에게조차 생각나게 하는 말을 계속 주어 그들을 일깨우려 했다.
+- 우리는 배운 점을 금방 잊을 수 있으므로, 좋은 영적 요점을 기록하고 때때로 다시 보는 실제적 방법이 도움이 된다.
+- 공책이나 대회 노트를 활용할 수 있지만, 모든 세부점을 무분별하게 적기보다 기억하고 적용할 핵심 요점을 선택해야 한다.
+- 스터디 바이블에 개인 연구 중 발견한 요점을 기록하면 성경 읽기와 출판물 연구가 더 흥미롭고 유익해진다.
+- 시편 119:111처럼 여호와의 생각나게 하는 것을 영구한 소유와 마음의 기쁨으로 삼아야 한다.
 
 ## 인용 성구
 
@@ -43,7 +58,7 @@ The theme for our program this month is “Treasure Jehovah’s Reminders.” An
 
 ## 관련 페이지
 
-[[entities/제프리 W. 잭슨]] · [[overview]]
+[[entities/제프리 W. 잭슨]] · [[overview]] · [[concepts/지혜와 분별력]] · [[concepts/격려와 세워 주는 말]] · [[concepts/성경과 영적 양식]]
 
 ## 출처
 - 동영상: <https://www.jw.org/ko/라이브러리/동영상/#ko/mediaitems/StudioTalks/pub-jwb_201705_2_VIDEO>

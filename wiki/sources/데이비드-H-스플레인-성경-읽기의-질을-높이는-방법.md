@@ -14,6 +14,10 @@ transcript_lang: E
 date: 2026-06-06
 scriptures: ["창세기 29:18", "창세기 26:8", "창세기 32", "창세기 25", "열왕기하 5:1", "창세기 3:15"]
 tags: [연설, 데이비드 H. 스플레인]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["성경과 영적 양식"]
+topic_status: curated
 ---
 
 # 데이비드 H. 스플레인: 성경 읽기의 질을 높이는 방법

@@ -24,6 +24,13 @@ LLM 에이전트(Claude Code 등)가 위키를 작성·유지하는 운영 규�
 
 # 위키 검색
 .venv/bin/python tools/wikisearch.py "평화"
+
+# 주제별 source만 검색하거나 연사로 좁히기
+.venv/bin/python tools/wikisearch.py --topic "평화" --type source
+.venv/bin/python tools/wikisearch.py --speaker "제프리 W. 잭슨" --type source
+
+# 지식화 완료 상태 전수 검사
+.venv/bin/python tools/wikilint.py --strict
 ```
 
 ## 파이프라인
@@ -43,5 +50,7 @@ URL ──jwfetch.py──▶ raw/(불변 원본)  ──LLM(에이전트)──
 - `wiki/` — LLM이 만드는 마크다운 지식 베이스(sources / concepts / entities / scriptures).
 - `index.md` — 전체 카탈로그. `log.md` — 시간순 작업 기록.
 - `tools/jwfetch.py` — 수집 CLI, `tools/jwlib.py` — 공용 로직, `tools/wikisearch.py` — 검색.
+- `tools/wiki_organize.py` — source 주제 분류와 concept 양방향 링크 동기화.
+- `tools/wikilint.py` — 요약 상태·분류·raw 대응·위키링크 전수 검사.
 
 Obsidian으로 `jw_wiki/` 폴더를 열면 위키링크/그래프뷰로 탐색할 수 있다.

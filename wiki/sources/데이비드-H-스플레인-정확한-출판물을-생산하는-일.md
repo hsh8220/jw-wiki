@@ -14,6 +14,10 @@ transcript_lang: E
 date: 2026-06-06
 scriptures: ["전도서 12:9,10"]
 tags: [연설, 데이비드 H. 스플레인]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["성경과 영적 양식", "진리와 거짓"]
+topic_status: curated
 ---
 
 # 데이비드 H. 스플레인: 정확한 출판물을 생산하는 일

@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["이사야 60:17", "미가 5:5", "스가랴 4:10"]
 tags: [연설, 데이비드 H. 스플레인]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["영적 장성과 훈련"]
+topic_status: curated
 ---
 
 # 데이비드 H. 스플레인: 그때를 기억하십니까?

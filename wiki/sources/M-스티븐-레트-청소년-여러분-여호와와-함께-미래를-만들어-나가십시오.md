@@ -14,6 +14,10 @@ transcript_lang: E
 date: 2026-06-06
 scriptures: ["디모데전서 6:19", "말라기 3:10", "시편 16:8", "잠언 13:20", "마태복음 6:20,21", "요한계시록 14:13", "잠언 29:25", "베드로전서 5:8"]
 tags: [연설, M. 스티븐 레트]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["격려와 세워 주는 말", "자녀와 청소년 교육"]
+topic_status: curated
 ---
 
 # M. 스티븐 레트: 청소년  여러분, 여호와와 함께 미래를 만들어 나가십시오!

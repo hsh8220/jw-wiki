@@ -13,6 +13,10 @@ first_published: 2015-08-17T12:06:19.010Z
 transcript_lang: none
 date: 2026-06-06
 tags: [연설, 새뮤얼 F. 허드]
+summary_status: unavailable
+summary_updated: ""
+topics: ["관대함과 감사"]
+topic_status: auto
 ---
 
 # 새뮤얼 F. 허드: 여호와의 관대함을 본받으십시오
@@ -28,7 +32,7 @@ _이 영상은 한국어·영어 자막이 모두 발행되지 않아 전사본�
 
 ## 관련 페이지
 
-[[entities/새뮤얼 F. 허드]] · [[overview]]
+[[entities/새뮤얼 F. 허드]] · [[overview]] · [[concepts/관대함과 감사]]
 
 ## 출처
 - 동영상: <https://www.jw.org/ko/라이브러리/동영상/#ko/mediaitems/StudioTalks/pub-jwban_201508_1_VIDEO>

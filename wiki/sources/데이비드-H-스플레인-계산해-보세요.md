@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["마태복음 19:28", "마태복음 19장", "욥기 1장"]
 tags: [연설, 데이비드 H. 스플레인]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["영적 장성과 훈련"]
+topic_status: curated
 ---
 
 # 데이비드 H. 스플레인: 계산해 보세요

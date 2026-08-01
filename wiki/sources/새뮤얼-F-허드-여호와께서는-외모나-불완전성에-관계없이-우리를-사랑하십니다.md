@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["사무엘상 16:3", "사무엘상 16:6", "마태복음 10:29-31", "사무엘하 9:8", "말라기 4:2", "마가복음 10:45", "고린도전서 15:22", "요한계시록 21:1-5"]
 tags: [연설, 새뮤얼 F. 허드]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["공정성과 편파 없음", "사랑"]
+topic_status: curated
 ---
 
 # 새뮤얼 F. 허드: 여호와께서는 외모나 불완전성에 관계없이 우리를 사랑하십니다

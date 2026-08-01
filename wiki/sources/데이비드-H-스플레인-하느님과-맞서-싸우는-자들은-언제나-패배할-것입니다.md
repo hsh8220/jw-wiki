@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["이사야 55:10,11", "사무엘상 16:1", "사무엘상 23:17", "열왕기상 2:15", "마태복음 2:1,2", "시편 37:1,2"]
 tags: [연설, 데이비드 H. 스플레인]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["여호와에 대한 신뢰와 가까움"]
+topic_status: curated
 ---
 
 # 데이비드 H. 스플레인: 하느님과 맞서 싸우는 자들은 언제나 패배할 것입니다

@@ -13,6 +13,10 @@ first_published: 2016-01-18T21:42:12.485Z
 transcript_lang: none
 date: 2026-06-06
 tags: [연설, M. 스티븐 레트]
+summary_status: unavailable
+summary_updated: ""
+topics: ["격려와 세워 주는 말"]
+topic_status: auto
 ---
 
 # M. 스티븐 레트: 진실한 칭찬은 언제나 유익하다!
@@ -28,7 +32,7 @@ _이 영상은 한국어·영어 자막이 모두 발행되지 않아 전사본�
 
 ## 관련 페이지
 
-[[entities/M. 스티븐 레트]] · [[overview]]
+[[entities/M. 스티븐 레트]] · [[overview]] · [[concepts/격려와 세워 주는 말]]
 
 ## 출처
 - 동영상: <https://www.jw.org/ko/라이브러리/동영상/#ko/mediaitems/StudioTalks/pub-jwban_201601_1_VIDEO>

@@ -14,6 +14,10 @@ transcript_lang: E
 date: 2026-06-06
 scriptures: ["잠언 3:9", "출애굽기 23:19", "요한계시록 4:11", "마태복음 24:45-47", "출애굽기 35", "마태복음 11:19", "잠언 3:27", "마가복음 12:42-44", "히브리서 6:10"]
 tags: [연설, M. 스티븐 레트]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["물질주의"]
+topic_status: curated
 ---
 
 # M. 스티븐 레트: ‘여러분이 가진 가치 있는 것들로 여호와를 공경하십시오’

@@ -14,6 +14,10 @@ transcript_lang: E
 date: 2026-06-06
 scriptures: ["요한복음 13:34,35", "레위기 19:18", "데살로니가전서 2:8", "요한복음 21:25", "빌립보서 2:17", "사도행전 28:15", "빌립보서 2:1-4", "고린도후서 8:8"]
 tags: [연설, 새뮤얼 F. 허드]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["사랑", "예수의 본과 제자도"]
+topic_status: curated
 ---
 
 # 새뮤얼 F. 허드: 사랑—예수의 제자들을 구별하는 표

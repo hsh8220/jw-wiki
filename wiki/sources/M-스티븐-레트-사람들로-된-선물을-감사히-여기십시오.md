@@ -14,6 +14,10 @@ transcript_lang: KO
 date: 2026-06-06
 scriptures: ["에베소서 4:8", "데살로니가전서 5장", "히브리서 13장", "히브리서 13:17", "로마서 15:30", "잠언 3:27", "디모데후서 4:6"]
 tags: [연설, M. 스티븐 레트]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["관대함과 감사"]
+topic_status: curated
 ---
 
 # M. 스티븐 레트: "사람들로 된 선물"을 감사히 여기십시오

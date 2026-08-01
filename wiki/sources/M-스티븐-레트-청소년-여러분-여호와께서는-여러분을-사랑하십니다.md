@@ -14,6 +14,10 @@ transcript_lang: E
 date: 2026-06-06
 scriptures: ["누가복음 2:42", "마태복음 21:15", "누가복음 10:27"]
 tags: [연설, M. 스티븐 레트]
+summary_status: complete
+summary_updated: 2026-07-31
+topics: ["사랑", "자녀와 청소년 교육"]
+topic_status: curated
 ---
 
 # M. 스티븐 레트: 청소년 여러분, 여호와께서는 여러분을 사랑하십니다
