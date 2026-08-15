@@ -20,6 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE_DIR = ROOT / "wiki" / "sources"
 CONCEPT_DIR = ROOT / "wiki" / "concepts"
 
+# 실행 시점의 날짜. 이미 기록된 summary_updated는 덮어쓰지 않는다.
+TODAY = __import__("datetime").date.today().isoformat()
+
 # 짧고 일반적인 단어("말", "영", "도움" 등)는 의도적으로 제외한다.
 TOPIC_RULES = {
     "가정과 결혼": ("가정", "결혼", "가족", "부부", "부모", "배우자", "남편", "아내"),
@@ -189,9 +192,13 @@ def organize(apply: bool = False):
             concept_sources[topic].append((path, fm))
 
         topic_value = "[" + ", ".join(f'"{topic}"' for topic in topics) + "]"
+        if status == "complete":
+            updated = fm.get("summary_updated") or TODAY
+        else:
+            updated = '""'
         new_text = upsert_frontmatter(text, {
             "summary_status": status,
-            "summary_updated": "2026-07-31" if status == "complete" else '""',
+            "summary_updated": updated,
             "topics": topic_value,
             "topic_status": topic_status,
         })
@@ -214,7 +221,7 @@ def organize(apply: bool = False):
                     line += f" — **{key}**"
                 links.append(line)
             text = path.read_text(encoding="utf-8")
-            path.write_text(replace_source_list(text, links, "2026-07-31"), encoding="utf-8")
+            path.write_text(replace_source_list(text, links, TODAY), encoding="utf-8")
 
     return {
         "sources": sum(statuses.values()),
